@@ -109,4 +109,6 @@ Hier gaan we door onze projecten board en gaan we eerst langs iedereen en vertel
 Vandaag hadden we ons product gepresenteerd aan de opdrachtgever.
 Hier presenteerden we de componenten uit Hygraph en kregen we nieuwe ideeën voor volgende sprint.
 
+Mohamed: Ik heb een Header en een Nav bar gemaakt voor ons project en die gepresenteerd aan onze opdrachtgever. Hij vond dat het er goed uit zag en toen vroeg ik of er nog wat animatie bij kon zoals dat je muis veranderd wanneer je ergens overheen hovered en hij zei dat dat ook wel een goed idee is. Ik heb verder geen feedback kunnen krijgen over de gedeelte waar ik aan heb gewerkt.
+
 Link opname: https://icthva-my.sharepoint.com/:v:/g/personal/stefan_van_der_kort_hva_nl/EaYZJLohkFZPlLplKBwv9GUBirfKf4JR3syPxAn8air0xg
