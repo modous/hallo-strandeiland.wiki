@@ -128,3 +128,49 @@ Met css heb ik tot slot een animatie gemaakt voor de articles dat ze weer versch
 		}
 	}
 ```
+
+Mohamed: Ik heb de Header en de Nav-bar gemaakt voor onze website. Ook heb ik geholpen met het opzetten van onze Hygraph omgeving.
+
+Zo ziet mijn Dropdown er uit:
+
+```HTML
+  <summary role="button">
+                <div class="dropdown">
+                    <svg
+                        width="40"
+                        height="32"
+                        viewBox="0 0 44 32"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                    >
+                        <rect width="44" height="4" fill="" />
+                        <rect y="14" width="44" height="4" fill="" />
+                        <rect y="28" width="44" height="4" fill="" />
+                    </svg>
+                    
+                </div>
+            </summary>
+```
+
+```CSS
+.Wensen:hover {
+		transform: scale(1.1);
+		transition-duration: 1s;
+	}
+
+	@media (min-width: 970px) {
+        .nav-link2{
+            display: block;
+        }
+        .Wensen{
+            display: block;
+        }
+        svg{
+            display: none;
+        }
+        details{
+        display: none;
+        
+    }
+	}
+```
