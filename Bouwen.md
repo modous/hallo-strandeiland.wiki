@@ -152,6 +152,8 @@ Zo ziet mijn Dropdown er uit:
             </summary>
 ```
 
+Hier heb je een voorbeeld van hoe ik mijn wensen Nav-link heb geanimeerd en hoe ik mijn nav-bar responsive heb gemaakt:
+
 ```CSS
 .Wensen:hover {
 		transform: scale(1.1);
